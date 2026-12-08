@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0f2936" />
+    <title>پارکور فیثاغورس | Pythagoras Parkour</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game-canvas"></canvas>
+      <div id="world-labels-layer" aria-hidden="true"></div>
+      <div id="ui-root"></div>
+      <div id="rotate-overlay" class="rotate-overlay hidden" aria-live="polite">
+        <div class="rotate-card">
+          <div class="rotate-icon">📱↻</div>
+          <h2>لطفاً گوشی را افقی نگه دارید</h2>
+          <p>برای دید بهتر مسیر پارکور و محاسبه مثلث فیثاغورس، حالت افقی (Landscape) پیشنهاد می‌شود.</p>
+          <button id="dismiss-rotate-btn" class="btn btn-secondary" type="button">
+            ادامه در همین حالت
+          </button>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
